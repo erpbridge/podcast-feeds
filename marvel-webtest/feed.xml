@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Marvel Web Player Test</title>
+<link>https://erpbridge.github.io/podcast-feeds/marvel-webtest/feed.xml</link>
+<atom:link href="https://erpbridge.github.io/podcast-feeds/marvel-webtest/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Private one-episode test of web player playback. Not for listening.</description>
+<language>en-us</language>
+<itunes:block>yes</itunes:block>
+<item>
+<title>19391001 - Ka-Zar (David Rand) Golden Age dive part 1</title>
+<guid isPermaLink="false">marvel-webtest-kazar-003</guid>
+<pubDate>Sun, 01 Oct 1939 12:00:00 GMT</pubDate>
+<itunes:duration>32:29</itunes:duration>
+<enclosure url="https://drive.usercontent.google.com/download?id=1Nt5La_fHLE-lL5yz-8QtZKiuKSuqX5W5&amp;export=view" length="62758310" type="audio/mp4"/>
+</item>
+</channel>
+</rss>
